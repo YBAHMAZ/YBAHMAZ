@@ -7,14 +7,14 @@
 
 ## 👨‍💻 About Me
 
-I'm a Full Stack Developer and software development student at **1337 (42 Network)**, Morocco.
+I'm a Full Stack Developer and software development student at **1337 (42 Network)** in Morocco.
 
-I'm passionate about backend development, database management, REST APIs, and building maintainable applications.
+I'm passionate about backend development, database management, REST API design, and building reliable, maintainable applications.
 
 - 🎓 Studying software development at 1337.
 - 💻 Interested in backend and full-stack development.
-- 🌱 Currently learning real-time communication with WebSockets.
-- 🚀 Always exploring new technologies and improving my skills.
+- 🌱 Currently exploring real-time communication with WebSockets and Socket.IO.
+- 🚀 Continuously learning new technologies and improving my technical skills.
 
 ---
 
@@ -26,10 +26,7 @@ I'm passionate about backend development, database management, REST APIs, and bu
 
 ### Backend Development
 
-![Backend](https://skillicons.dev/icons?i=nodejs,nestjs&theme=dark)
-
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-2563EB?style=for-the-badge)
+![Backend](https://skillicons.dev/icons?i=nodejs,nestjs&theme=dark) ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white) ![REST API](https://img.shields.io/badge/REST%20API-2563EB?style=for-the-badge)
 
 ### Frontend Development
 
@@ -37,9 +34,7 @@ I'm passionate about backend development, database management, REST APIs, and bu
 
 ### Databases & ORM
 
-![Databases](https://skillicons.dev/icons?i=postgres,prisma&theme=dark)
-
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![Databases](https://skillicons.dev/icons?i=postgres,prisma&theme=dark) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 
 ### DevOps & Tools
 
@@ -51,44 +46,46 @@ I'm passionate about backend development, database management, REST APIs, and bu
 
 ### StudyHub — Collaborative Learning Platform
 
-A full-stack platform designed to help students connect, collaborate, and manage their study activities.
+_NestJS, TypeScript, PostgreSQL, Prisma ORM, Next.js_
+
+A full-stack collaborative learning platform designed to help students connect, collaborate, and organize their study activities.
 
 **My contributions:**
 
-- Friend system and user search.
-- Action-based notifications.
-- Study-time tracking and dashboard statistics.
-- User activity tracking.
-- Room search and pagination.
-- User settings.
-
-![StudyHub Stack](https://skillicons.dev/icons?i=nestjs,nextjs,ts,postgres,prisma&theme=dark)
+- Implemented the friend system, user search, suggestions, and pagination.
+- Developed action-based notifications.
+- Implemented study-time tracking and dashboard statistics.
+- Developed user activity tracking.
+- Implemented room search, suggestions, and pagination.
+- Contributed to user settings.
 
 ### Webserv — HTTP Server
 
-An HTTP server developed in C++ to explore network programming, HTTP communication, and server architecture.
+_C++, HTTP, TCP Sockets_
 
-![Webserv Stack](https://skillicons.dev/icons?i=cpp,linux&theme=dark)
+An HTTP server developed in C++ to explore network programming, socket communication, HTTP request handling, and server architecture.
 
-### Inception — Docker Infrastructure
+### Inception — Containerized Infrastructure
 
-A containerized infrastructure using Docker Compose to manage Nginx, WordPress, and MariaDB services.
+_Docker, Docker Compose, Nginx, MariaDB, WordPress_
 
-![Inception Stack](https://skillicons.dev/icons?i=docker,nginx,wordpress,linux,bash&theme=dark)
+- Built a multi-container infrastructure using Docker Compose.
+- Configured Nginx with TLS, WordPress, and MariaDB services.
+- Managed persistent storage and container networking.
 
 ### [cub3D — Raycasting Engine](https://github.com/YBAHMAZ/Game3D)
 
-A first-person graphics engine developed in C using raycasting techniques and MiniLibX.
+_C, MiniLibX_
 
-![cub3D Stack](https://skillicons.dev/icons?i=c,linux&theme=dark)
+A first-person graphics engine developed in C using raycasting techniques, focusing on graphics programming, map parsing, and event handling.
 
 ### Mini Chat — Real-Time Messaging
 
-A personal project exploring real-time messaging, WebSockets, and persistent message history.
+_NestJS, TypeScript, PostgreSQL, Prisma ORM, Next.js, Socket.IO_
+
+A personal project focused on real-time messaging, WebSocket communication, and persistent message history.
 
 **Status:** In progress.
-
-![Mini Chat Stack](https://skillicons.dev/icons?i=nestjs,nextjs,ts,postgres,prisma&theme=dark)
 
 ---
 
@@ -96,18 +93,17 @@ A personal project exploring real-time messaging, WebSockets, and persistent mes
 
 ![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YBAHMAZ&theme=tokyonight)
 
-![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YBAHMAZ&theme=tokyonight)
-![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YBAHMAZ&theme=tokyonight)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YBAHMAZ&theme=tokyonight) ![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YBAHMAZ&theme=tokyonight)
 
 ---
 
 ## 🎯 Currently Learning
 
-- Advanced Backend Development
-- WebSockets & Real-Time Communication
-- Software Architecture
-- Database Design
-- Application Security
+- Advanced backend development
+- WebSockets and real-time communication
+- Software architecture
+- Database design
+- Application security
 
 ---
 
