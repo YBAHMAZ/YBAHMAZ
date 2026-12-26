@@ -91,9 +91,7 @@ A personal project focused on real-time messaging, WebSocket communication, and 
 
 ## 📊 GitHub Statistics
 
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YBAHMAZ&theme=tokyonight)
-
-![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YBAHMAZ&theme=tokyonight) ![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YBAHMAZ&theme=tokyonight)
+![GitHub Stats](./profile/stats.svg) ![Top Languages](./profile/top-langs.svg)
 
 ---
 
