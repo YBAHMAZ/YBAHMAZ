@@ -1,121 +1,119 @@
 
-# Hi, I'm Youssef Bahmaz 👋
+![Header](https://capsule-render.vercel.app/api?type=waving&color=1E3A5F&height=220&section=header&text=Youssef%20Bahmaz&fontSize=45&fontColor=FFFFFF&fontAlignY=35&desc=Full%20Stack%20Developer&descSize=20&descAlignY=58)
 
-**Full Stack Developer | Backend & Database Development**
+![42 Network](https://img.shields.io/badge/1337-42%20Network-000000?style=for-the-badge&logo=42&logoColor=white)
+![Location](https://img.shields.io/badge/Location-Morocco-1E3A5F?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-Backend%20Development-2563EB?style=for-the-badge)
 
-1337 (42 Network) — Khouribga, Morocco
+## 👨‍💻 About Me
 
-## About Me
+I'm a Full Stack Developer and software development student at **1337 (42 Network)**, Morocco.
 
-I'm a software development student at **1337 (42 Network)** with a background in systems programming and full-stack web development.
+I'm passionate about backend development, database management, REST APIs, and building maintainable applications.
 
-I'm passionate about backend development, database management, designing REST APIs, and solving problems through clean and maintainable code.
+- 🎓 Studying software development at 1337.
+- 💻 Interested in backend and full-stack development.
+- 🌱 Currently learning real-time communication with WebSockets.
+- 🚀 Always exploring new technologies and improving my skills.
 
-- Currently learning WebSockets and real-time application development.
-- Interested in backend architecture, database design, and systems programming.
-- Always exploring new technologies and improving my technical skills.
+---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 ### Programming Languages
 
-- C
-- C++
-- JavaScript
-- TypeScript
+![Languages](https://skillicons.dev/icons?i=c,cpp,js,ts&theme=dark)
 
 ### Backend Development
 
-- Node.js
-- NestJS
-- REST APIs
-- Socket.IO
+![Backend](https://skillicons.dev/icons?i=nodejs,nestjs&theme=dark)
+
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-2563EB?style=for-the-badge)
 
 ### Frontend Development
 
-- React
-- Next.js
-- HTML
-- CSS
-- Tailwind CSS
+![Frontend](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=dark)
 
 ### Databases & ORM
 
-- PostgreSQL
-- Prisma ORM
+![Databases](https://skillicons.dev/icons?i=postgres,prisma&theme=dark)
+
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 
 ### DevOps & Tools
 
-- Docker
-- Docker Compose
-- Nginx
-- Git & GitHub
-- Bash
+![Tools](https://skillicons.dev/icons?i=docker,nginx,linux,git,github,bash,vscode&theme=dark)
 
-## Featured Projects
+---
+
+## 🚀 Featured Projects
 
 ### StudyHub — Collaborative Learning Platform
 
-A full-stack web application designed to help students connect, collaborate, and organize their study activities.
+A full-stack platform designed to help students connect, collaborate, and manage their study activities.
 
 **My contributions:**
 
-- Friend system, user search, suggestions, and pagination.
-- Action-based notification system.
+- Friend system and user search.
+- Action-based notifications.
 - Study-time tracking and dashboard statistics.
 - User activity tracking.
-- Room discovery and pagination.
+- Room search and pagination.
 - User settings.
 
-**Technologies:** NestJS, Next.js, TypeScript, PostgreSQL, Prisma.
+![StudyHub Stack](https://skillicons.dev/icons?i=nestjs,nextjs,ts,postgres,prisma&theme=dark)
 
 ### Webserv — HTTP Server
 
-An HTTP server implemented in C++ as part of the 42 curriculum, focusing on network programming, socket communication, and HTTP request handling.
+An HTTP server developed in C++ to explore network programming, HTTP communication, and server architecture.
 
-**Technologies:** C++, TCP Sockets, HTTP.
+![Webserv Stack](https://skillicons.dev/icons?i=cpp,linux&theme=dark)
 
-### Inception — Containerized Infrastructure
+### Inception — Docker Infrastructure
 
-A multi-container infrastructure using Docker Compose, providing isolated services for Nginx, WordPress, and MariaDB.
+A containerized infrastructure using Docker Compose to manage Nginx, WordPress, and MariaDB services.
 
-**Technologies:** Docker, Docker Compose, Nginx, MariaDB, WordPress.
+![Inception Stack](https://skillicons.dev/icons?i=docker,nginx,wordpress,linux,bash&theme=dark)
 
 ### [cub3D — Raycasting Engine](https://github.com/YBAHMAZ/Game3D)
 
-A first-person graphics engine based on raycasting, exploring graphics programming, map parsing, and event handling.
+A first-person graphics engine developed in C using raycasting techniques and MiniLibX.
 
-**Technologies:** C, MiniLibX.
+![cub3D Stack](https://skillicons.dev/icons?i=c,linux&theme=dark)
 
 ### Mini Chat — Real-Time Messaging
 
-A personal learning project focused on real-time communication, WebSocket events, and persistent message history.
+A personal project exploring real-time messaging, WebSockets, and persistent message history.
 
 **Status:** In progress.
 
-**Technologies:** NestJS, Next.js, Socket.IO, PostgreSQL, Prisma.
+![Mini Chat Stack](https://skillicons.dev/icons?i=nestjs,nextjs,ts,postgres,prisma&theme=dark)
 
-## Currently Learning
+---
 
-- Advanced backend development
-- Real-time communication
-- Software architecture
-- Database design
-- Application security
+## 📊 GitHub Statistics
 
-## Soft Skills
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YBAHMAZ&show_icons=true&theme=tokyonight&hide_border=true)
 
-- Problem-solving
-- Teamwork and collaboration
-- Autonomy
-- Attention to detail
-- Adaptability and continuous learning
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YBAHMAZ&layout=compact&theme=tokyonight&hide_border=true)
 
-## GitHub Activity
+[View my contribution activity](https://github.com/YBAHMAZ)
 
-- [My Repositories](https://github.com/YBAHMAZ?tab=repositories)
-- [My Contributions](https://github.com/YBAHMAZ)
+---
 
-## Connect with Me
+## 🎯 Currently Learning
 
-- [GitHub](https://github.com/YBAHMAZ)
+- Advanced Backend Development
+- WebSockets & Real-Time Communication
+- Software Architecture
+- Database Design
+- Application Security
+
+---
+
+## 🤝 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-YBAHMAZ-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YBAHMAZ)
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=1E3A5F&height=120&section=footer)
