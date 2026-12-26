@@ -44,11 +44,11 @@ I'm passionate about backend development, database management, REST API design, 
 
 ## 🚀 Featured Projects
 
-### StudyHub — Collaborative Learning Platform
+### [StudyHub — Collaborative Learning Platform](https://github.com/moumniucf/ft_transcendence_studyhub)
 
 _NestJS, TypeScript, PostgreSQL, Prisma ORM, Next.js_
 
-A full-stack collaborative learning platform designed to help students connect, collaborate, and organize their study activities.
+A team-developed full-stack web application designed to help students connect, collaborate, and organize their study activities.
 
 **My contributions:**
 
@@ -58,6 +58,7 @@ A full-stack collaborative learning platform designed to help students connect, 
 - Developed user activity tracking.
 - Implemented room search, suggestions, and pagination.
 - Contributed to user settings.
+
 
 ### Webserv — HTTP Server
 
