@@ -94,11 +94,10 @@ A personal project exploring real-time messaging, WebSockets, and persistent mes
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YBAHMAZ&show_icons=true&theme=tokyonight&hide_border=true)
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YBAHMAZ&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YBAHMAZ&layout=compact&theme=tokyonight&hide_border=true)
-
-[View my contribution activity](https://github.com/YBAHMAZ)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YBAHMAZ&theme=tokyonight)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YBAHMAZ&theme=tokyonight)
 
 ---
 
