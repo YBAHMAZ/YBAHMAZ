@@ -29,7 +29,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=YBAHMAZ&layout=compact&theme=tokyonight&hide_border=true
+          options: username=YBAHMAZ&layout=compact&theme=tokyonight&hide_border=true&role=OWNER,COLLABORATOR,ORGANIZATION_MEMBER
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
